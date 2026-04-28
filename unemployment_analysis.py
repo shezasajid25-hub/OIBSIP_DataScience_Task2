@@ -1,7 +1,7 @@
 # ============================================================
 #  OIBSIP Task 2 — Unemployment Analysis with Python
 #  Domain : Data Science
-#  Author : <YOUR NAME>
+#  Author : Sheza Sajid
 # ============================================================
 
 # ---------- 1. Install Libraries (run once in terminal) ----------
